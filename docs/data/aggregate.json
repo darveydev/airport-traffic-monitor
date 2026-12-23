@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-22T23:50:34.165Z",
- "generatedAtLocal": "2026-12-23 07:50",
+ "generatedAt": "2026-12-23T05:55:00.725Z",
+ "generatedAtLocal": "2026-12-23 13:55",
  "timezone": "Asia/Shanghai",
  "today": "2026-12-23",
  "cycleStart": "2026-12-01",
  "resetDay": 1,
- "nowHourKey": "2026-12-23T07",
+ "nowHourKey": "2026-12-23T13",
  "staleMinutes": 60,
  "totals": {
   "up": 4123168604,
